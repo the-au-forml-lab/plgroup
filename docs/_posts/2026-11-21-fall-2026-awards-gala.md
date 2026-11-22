@@ -1,5 +1,5 @@
 ---
-title: "Spring 2027 Awards Gala + Org Updates"
+title: "Fall 2026 Awards Gala + Org Updates"
 layout: post
 excerpt_separator: <!--more-->
 ---
@@ -10,7 +10,7 @@ This past Friday, November 20th, we wrapped up the Fall 2026 proceedings with th
 
 ## Awards Gala Results
 
-Please see below for the finalized votes for the Spring 2025 PL Reading Group Awards Gala.
+Please see below for the finalized votes for the Fall 2026 PL Reading Group Awards Gala.
 
 - The Librarian - _On the minimal synchronism needed for distributed consensus_
 - Who Woulda Thunk It - _On the minimal synchronism needed for distributed consensus_
