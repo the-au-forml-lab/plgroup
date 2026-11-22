@@ -10,7 +10,7 @@ This past Friday, April 24th, we wrapped up the Spring 2026 proceedings with the
 
 ## Awards Gala Results
 
-Please see below for the finalized votes for the Spring 2025 PL Reading Group Awards Gala.
+Please see below for the finalized votes for the Spring 2026 PL Reading Group Awards Gala.
 
 - Statue of Liberty - _Reversible Computing From a PL Perspective_
 - Written in Stone - _Binary Search -- Think Positive_
